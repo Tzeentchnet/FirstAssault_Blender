@@ -1,5 +1,17 @@
 # First Assault Importer for Blender 5.2
 
+> [!NOTE]
+> **How to get the game:** it is no longer listed in the Steam store, but Steam can still install it. With Steam installed, do one of these:
+>
+> - Send this address in a Steam chat, then click it:
+>   ```
+>   steam://install/369200
+>   ```
+> - Or enter this in a Windows console (Command Prompt or PowerShell):
+>   ```
+>   start steam://install/369200
+>   ```
+
 ![Motoko firing beside a Tachikoma on the Urban map, rendered in Blender](docs/images/hero.jpg)
 
 Imports characters, weapons, Tachikomas, props, effect meshes, animations and complete maps from
