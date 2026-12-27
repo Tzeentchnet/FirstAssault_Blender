@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+id = "firstassault_importer"
+version = "1.4.0"
+name = "First Assault Importer"
+tagline = "Import First Assault models, animations, props and maps"
+maintainer = "First Assault Importer contributors"
+type = "add-on"
+tags = ["Import-Export", "Animation", "Material"]
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Read the game archives; optionally extract textures"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc"]
